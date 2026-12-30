@@ -23,6 +23,7 @@
         
         <button class="btn btn-primary"><i class="fa fa-google" style="font-size:36px"><input type="submit" class="btn btn-primary" value="">Loggati con Google</i></button>
         </form>
+        <center><p>Drive Google Client v0.3</p></center>    
         </div>
     </body>
 </html>

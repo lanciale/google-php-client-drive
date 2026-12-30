@@ -37,6 +37,8 @@
             ?>
            <button class="btn btn-outline-primary" onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
             <button class="btn btn-outline-primary" onclick="window.open('upload.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Upload un file</button>
+            <center><p>Drive Google Client v0.3</p></center>
         </div>
+        
         </body>
 </html>
