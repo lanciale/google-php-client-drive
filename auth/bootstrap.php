@@ -19,7 +19,6 @@
         $client->setRedirectUri($client_redirect);
         $client->addScope("email");
         $client->addScope("profile");
-        $client->addScope(Google\Service\Drive::DRIVE_READONLY);
         $client->addScope(Google\Service\Drive::DRIVE);
         $client->setAccessType('offline');
         return $client;

@@ -1,6 +1,7 @@
 <?php
     error_reporting(E_ALL & ~E_WARNING);
     require_once __DIR__."/auth/bootstrap.php";
+
 ?>
 
 <html>
@@ -35,7 +36,7 @@
                 readDriveFolder($client,$folderId);
                 
             ?>
-           <button onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
+           <button class="btn btn-outline-primary" onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
         <div class="upload-container"> 
            <form method='post' enctype='multipart/form-data' action='lib/upload.php?idFolder=<?php echo $_GET['idFolder']; ?>'>
                 <button for="file-upload" class="custom-file-btn">  
