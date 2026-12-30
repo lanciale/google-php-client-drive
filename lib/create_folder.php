@@ -9,11 +9,7 @@
         $idFolder = trim($_GET['idFolder']);
 
         createDriveFolder($client,$_POST['nomeCartella'],$idFolder);
-        if($idFolder == "root"){
-            header("Location:../home.php?idFolder=root");
-        }else{  
-            header("Location:../folder.php?idFolder=".$idFolder);
-        }
+        echo "<script>window.close();</script>";
     }
 
 ?>

@@ -10,7 +10,7 @@
             <?php
                 require_once __DIR__."/lib/folder.php";
             ?>
-            <p>Crea una nuova cartella in questa directory premi <a href='create_folder.php?idFolder= <?php echo $_GET['idFolder']; ?>'>qui</a></p>
+            <button onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
              <div class="upload-container"> 
            <form method='post' enctype='multipart/form-data' action='lib/upload.php?idFolder=<?php echo $_GET['idFolder']; ?>'>
                 <button for="file-upload" class="custom-file-btn">  

@@ -46,7 +46,7 @@
            $icona = '<i class="bi bi-folder-fill text-warning me-2"></i>';
            $link  = '<a href="folder.php?idFolder=' . $id . '">' . $icona . $nome . '</a>';
            $tipo  = 'Cartella';
-           $eliminaOggetto = "<a href='/lib/delete.php?idObject=".$id."&folderId=".$folderId."'>Elimina</a>";
+           $eliminaOggetto = "<a href='/lib/delete.php?idObject=".$id."&idFolder=".$folderId."'>Elimina</a>";
 
         } else {
             $icona = '<i class="bi bi-file-earmark me-2"></i>';
