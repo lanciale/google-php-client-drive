@@ -20,7 +20,8 @@
           align-items: center;
           height: 200px;
         ">
-        <button class="btn btn-primary"><i class="fa fa-google" style="font-size:36px"><input type="submit" class="btn btn-primary" value="Loggati con Google"></i></button>
+        
+        <button class="btn btn-primary"><i class="fa fa-google" style="font-size:36px"><input type="submit" class="btn btn-primary" value="">Loggati con Google</i></button>
         </form>
         </div>
     </body>

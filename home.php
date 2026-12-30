@@ -1,7 +1,9 @@
 <?php
     error_reporting(E_ALL & ~E_WARNING);
     require_once __DIR__."/auth/bootstrap.php";
-
+    if(empty($_SESSION['access_token'])){
+        header("Location: logout.php");
+    }
 ?>
 
 <html>

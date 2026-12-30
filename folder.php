@@ -1,3 +1,8 @@
+<?php
+    if(empty($_SESSION['access_token'])){
+        header("Location: logout.php");
+    }
+?>
 <html>
     <head> 
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">

@@ -25,6 +25,7 @@
     }
 
     function setClientAccessToken($redirect_url){
+        
         $client = createClient($clientID,$clientSecret,$redirect_url);
         $client->setAccessToken($_SESSION['access_token']);
         return $client;  
