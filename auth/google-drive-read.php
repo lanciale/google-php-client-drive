@@ -49,12 +49,13 @@
            $icona = '<i class="bi bi-folder-fill text-warning me-2"></i>';
            $link  = '<a href="folder.php?idFolder=' . $id . '">' . $icona . $nome . '</a>';
            $tipo  = 'Cartella';
-           $eliminaOggetto = "<a href='/lib/delete.php?idObject=".$id."&idFolder=".$folderId."' >Elimina</a>";
+           $eliminaOggetto = "<a href='/lib/delete.php?idObject=".$id."&idFolder=".$folderId."' style='color:red'>Elimina</a>";
         } else {
             $icona = '<i class="bi bi-file-earmark me-2"></i>';
             $link  = '<a href="lib/read.php?idFile=' . $id . '" target="_blank" rel="noopener noreferrer">' . $icona . $nome . '</a>';
             $tipo  = 'File';
-            $eliminaOggetto = "<a href='/lib/delete.php?idObject=".$id."&idFolder=".$folderId."'>Elimina</a>";
+            $eliminaOggetto = "<a href='/lib/delete.php?idObject=".$id."&idFolder=".$folderId."' style='color:red'>Elimina</a>";
+           
         }
         
         echo '<tr><td>' . $link . '</td><td>' . $tipo . '</td><td>'.$eliminaOggetto.'</td></tr>';
