@@ -1,8 +1,7 @@
 <?php
    require_once __DIR__."/../auth/bootstrap.php";
 
-    $redirectUrlFolder="https://test-google-drive.lancia.com/create_folder.php";
-    $client = createClient($clientID,$clientSecret,$redirectUrlFolder);
+    $client = createClient($clientID,$clientSecret,$redirect_url);
     $client->setAccessToken($_SESSION['access_token']);
 
     if(!empty($_POST['nomeCartella'])){

@@ -31,12 +31,9 @@
             </div>
             <h3>Il mio Drive</h3>
             <?php
-
-                $redirect_url="https://test-google-drive.lancia.com/home.php";
                 $client = setClientAccessToken($redirect_url);
                 $folderId="root";
                 readDriveFolder($client,$folderId);
-                
             ?>
            <button class="btn btn-outline-primary" onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
             <button class="btn btn-outline-primary" onclick="window.open('upload.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Upload un file</button>
