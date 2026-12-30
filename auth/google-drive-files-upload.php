@@ -11,7 +11,7 @@
             'parents' => [$folderId]
         ]);
         $file = $service->files->create($fileMetadata, [
-              'data'       => file_get_contents($_FILES['fileToUpload']['tmp_name']), // il CONTENUTO
+              'data'       => file_get_contents($_FILES['fileToUpload']['tmp_name']), 
               'mimeType'   => mime_content_type($_FILES['fileToUpload']['tmp_name']),
               'uploadType' => 'multipart',
               'fields'     => 'id, name, size',       

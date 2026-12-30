@@ -1,7 +1,7 @@
 <?php
     require_once  __DIR__."/auth/bootstrap.php";
      
-    $redirect_url = "https://test-google-flutter.lancia.com/login.php";
+    $redirect_url = "https://test-google-drive.lancia.com/login.php";
     $client = createClient($clientID,$clientSecret,$redirect_url);
 
     if(empty($_GET['code'])){

@@ -1,7 +1,7 @@
 <?php
    require_once __DIR__."/../auth/bootstrap.php";
 
-    $redirectUrlFolder="https://test-google-flutter.lancia.com/create_folder.php";
+    $redirectUrlFolder="https://test-google-drive.lancia.com/create_folder.php";
     $client = createClient($clientID,$clientSecret,$redirectUrlFolder);
     $client->setAccessToken($_SESSION['access_token']);
 

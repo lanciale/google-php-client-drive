@@ -1,6 +1,11 @@
+<?php
+require_once __DIR__."/auth/bootstrap.php";
+    if(empty($_SESSION['access_token'])){
+        header("Location: logout.php");
+    }
+?>
 <html>
     <head>
-
     </head>
     <body>
          <div class="upload-container"> 

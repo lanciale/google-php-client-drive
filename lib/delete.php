@@ -1,7 +1,7 @@
 <?php
     require_once __DIR__."/../auth/bootstrap.php";
 
-    $redirect_url = "https://test-google-flutter.lancia.com/delete.php";
+    $redirect_url = "https://test-google-drive.lancia.com/delete.php";
     $client = setClientAccessToken($redirect_url);
     deleteFileFromDrive($client,$_GET['idObject']);
 

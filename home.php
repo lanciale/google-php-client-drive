@@ -32,7 +32,7 @@
             <h3>Il mio Drive</h3>
             <?php
 
-                $redirect_url="https://test-google-flutter.lancia.com/home.php";
+                $redirect_url="https://test-google-drive.lancia.com/home.php";
                 $client = setClientAccessToken($redirect_url);
                 $folderId="root";
                 readDriveFolder($client,$folderId);

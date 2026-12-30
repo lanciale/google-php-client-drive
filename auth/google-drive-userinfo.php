@@ -3,7 +3,7 @@
 
     
     function userInformation(){
-        $redirect_url = "https://test-google-flutter.lancia.com/home.php";
+        $redirect_url = "https://test-google-drive.lancia.com/home.php";
 
         $client = setClientAccessToken($redirect_url);
 
