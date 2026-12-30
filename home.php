@@ -35,7 +35,6 @@
                 readDriveFolder($client,$folderId);
                 
             ?>
-
            <button onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
         <div class="upload-container"> 
            <form method='post' enctype='multipart/form-data' action='lib/upload.php?idFolder=<?php echo $_GET['idFolder']; ?>'>
