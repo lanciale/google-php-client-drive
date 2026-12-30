@@ -1,0 +1,5 @@
+<?php
+$clientID = "INSERIRE IL CLIENT ID DELL'APPLICAZIONE GOOGLE";
+$clientSecret = "INSERIRE IL CLIENT SECRET";
+
+?>
