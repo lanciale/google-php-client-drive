@@ -5,9 +5,5 @@
 
     //print_r($_FILES['fileToUpload']);
     uploadFileToDrive($client,$_FILES['fileToUpload'],$_GET['idFolder']);
-    if($_GET['idFolder'] == "root"){
-            header("Location:../home.php?idFolder=".$_GET['idFolder']);
-    }else{
-        header("Location:../folder.php?idFolder=".$_GET['idFolder']);
-    }
+    echo "<script>window.close();</script>";
 ?>

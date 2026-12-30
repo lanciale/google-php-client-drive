@@ -1,4 +1,6 @@
 <?php 
+
+
  function readDriveFolder($client,$folderId){
         echo '<head> <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
@@ -31,12 +33,13 @@
             'supportsAllDrives' => true
         ]);
 
+
         echo '<table class="table table-hover align-middle">';
         echo '<thead><tr><th>Nome</th><th>Tipo</th></tr></thead>';
         echo '<tbody>';
     
 
-
+    $i=0;
     foreach ($res->getFiles() as $file) {
         $isCartella = $file->getMimeType() === 'application/vnd.google-apps.folder';
         $nome = htmlspecialchars($file->getName());
@@ -53,7 +56,7 @@
             $tipo  = 'File';
             $eliminaOggetto = "<a href='/lib/delete.php?idObject=".$id."&idFolder=".$folderId."'>Elimina</a>";
         }
-
+        
         echo '<tr><td>' . $link . '</td><td>' . $tipo . '</td><td>'.$eliminaOggetto.'</td></tr>';
 }
 

@@ -37,14 +37,7 @@
                 
             ?>
            <button class="btn btn-outline-primary" onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
-        <div class="upload-container"> 
-           <form method='post' enctype='multipart/form-data' action='lib/upload.php?idFolder=<?php echo $_GET['idFolder']; ?>'>
-                <button for="file-upload" class="custom-file-btn">  
-                <input type='file' name='fileToUpload' id='fileToUpload'>
-                 📎 Allega file 
-                </button>            
-            </form>
-        </div>
+            <button class="btn btn-outline-primary" onclick="window.open('upload.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Upload un file</button>
         </div>
         </body>
 </html>
