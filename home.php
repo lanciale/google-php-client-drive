@@ -16,7 +16,8 @@
         <title>Client Drive Google - Home</title></head>
   </head>
         <body>
-        <div class="container" style="width: 65%;">
+        
+        <div class="container" style="width: 65%;" id="verificaArea">
             <div class="d-flex justify-content-end p-2">
             <div class="btn-group">
             <?php
@@ -36,8 +37,10 @@
                 readDriveFolder($client,$folderId);
             ?>
            <button class="btn btn-outline-primary" onclick="window.open('create_folder.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Crea una cartella</button>
-            <button class="btn btn-outline-primary" onclick="window.open('upload.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Upload un file</button>
+           <script src='JS/aggiornaPagina.js'></script>
+           <button class="btn btn-outline-primary" onclick="window.open('upload.php?idFolder=<?php echo $_GET['idFolder']; ?>', 'popup', 'width=600,height=400')">Upload un file</button>
             <center><p>Drive Google Client v0.3</p></center>
+            
         </div>
         
         </body>

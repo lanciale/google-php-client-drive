@@ -8,6 +8,7 @@
         $idFolder = trim($_GET['idFolder']);
 
         createDriveFolder($client,$_POST['nomeCartella'],$idFolder);
+        echo "<script src='JS/aggiornaPagina.js'></script>";
         echo "<script>window.close();</script>";
     }
 
