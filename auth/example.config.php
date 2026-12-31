@@ -2,4 +2,5 @@
 $clientID = "INSERIRE IL CLIENT ID DELL'APPLICAZIONE GOOGLE";
 $clientSecret = "INSERIRE IL CLIENT SECRET";
 
+$redirect_url = "[INSERIRE L'URL]";
 ?>
